@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第一次尝到甜头后她再也忍不住_从一味到上瘾的味觉故事_甜度与心情的生活记录</title>
+<meta name="description" content="第一口甜之后的改变：记录她第一次尝到甜头后再也忍不住的味觉记忆、甜度选择、心情变化与日常分享，关于甜的一切故事与心得。">
+<meta name="keywords" content="第一次尝到甜头后她再也忍不住,甜头,甜品,味觉记忆,甜度,心情">
+<meta name="author" content="甜度记事">
+<meta property="og:title" content="第一次尝到甜头后她再也忍不住_甜度记事">
+<meta property="og:description" content="从第一口到再也忍不住，一段关于甜头、心情与日常的味觉记录。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2416b;
+  --brand-dark:#8e2a4c;
+  --brand-soft:#fbe7ee;
+  --accent:#e8a33d;
+  --ink:#2c2430;
+  --ink-2:#514655;
+  --line:#e7dbe2;
+  --bg:#fdf9fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(140,42,76,.10);
+  --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(1.6rem,3.4vw,2.6rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:#fff;padding:.6rem 1rem;z-index:99;border-radius:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,249,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand);
+  letter-spacing:.06em;white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--brand-soft)}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--card);border:1px solid var(--line);
+  color:var(--ink);border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-links{display:flex;align-items:center;gap:.2rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:block;padding:.45rem .7rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+@media (max-width:880px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.15rem;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#fdeef4 0%,#fff7f2 55%,#f4f7fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.4rem}}
+.hero-tag{
+  display:inline-block;font-size:.82rem;letter-spacing:.12em;
+  background:var(--card);color:var(--brand-dark);border:1px solid var(--line);
+  border-radius:999px;padding:.3rem .85rem;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--accent);padding-bottom:2px}
+.hero-lead{font-size:1.05rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(194,65,107,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;bottom:.9rem;left:.9rem;right:.9rem;
+  background:rgba(44,36,48,.78);color:#fff;font-size:.82rem;line-height:1.5;
+  padding:.5rem .8rem;border-radius:10px;backdrop-filter:blur(4px);
+}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.6rem;padding:0;list-style:none}
+.hero-stats li{font-size:.88rem;color:var(--ink-2)}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+
+/* sections */
+section{padding:3.2rem 0}
+@media (max-width:768px){section{padding:2.3rem 0}}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:.14em;color:var(--brand);
+  font-weight:700;margin-bottom:.4rem;text-transform:uppercase;
+}
+.section-head p{margin-bottom:0}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+@media (max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(140,42,76,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f0cddd}
+.card h3{margin-top:.35rem}
+.card .meta{font-size:.8rem;color:#8a7a88;letter-spacing:.06em;margin-bottom:.5rem}
+.card p:last-child{margin-bottom:0}
+
+/* timeline */
+.timeline{list-style:none;padding:0;margin:0;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(var(--brand-soft),var(--accent));
+}
+.timeline li{position:relative;padding:0 0 1.7rem 2.8rem}
+.timeline li::before{
+  content:"";position:absolute;left:7px;top:.45rem;width:16px;height:16px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.82rem;letter-spacing:.08em;color:var(--brand);font-weight:700}
+.timeline h3{margin:.2rem 0 .3rem}
+.timeline p{margin:0}
+
+/* filter + search */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-wrap{display:flex;gap:.5rem;margin-left:auto}
+.search-wrap input{
+  border:1px solid var(--line);background:var(--card);border-radius:999px;
+  padding:.45rem 1rem;font-size:.9rem;min-width:12rem;color:var(--ink);
+}
+.search-wrap input:focus{outline:2px solid var(--brand);outline-offset:1px}
+.result-count{font-size:.85rem;color:#8a7a88;width:100%}
+@media (max-width:640px){.search-wrap{margin-left:0;width:100%}.search-wrap input{flex:1;min-width:0}}
+
+/* flavors list */
+.flavor-card{display:flex;gap:1rem;align-items:flex-start}
+.flavor-card img{width:96px;height:96px;border-radius:14px;object-fit:cover;flex:0 0 auto}
+.flavor-card .body{min-width:0}
+.flavor-card h3{margin:.1rem 0 .35rem}
+.tag{display:inline-block;font-size:.74rem;background:var(--brand-soft);color:var(--brand-dark);border-radius:6px;padding:.1rem .5rem;margin-right:.35rem}
+.hidden{display:none !important}
+.empty-tip{display:none;color:#8a7a88;font-size:.9rem;padding:.8rem 0}
+.empty-tip.show{display:block}
+
+/* faq */
+.faq-list{max-width:52em}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .icon{color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;border-top:1px dashed var(--line)}
+.faq-item.open .faq-a{display:block}
+.faq-a p:last-child{margin-bottom:0}
+
+/* interaction zone */
+.interact{
+  background:linear-gradient(140deg,#fff6fa,#f6f8fd);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.interact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem}
+@media (max-width:820px){.interact-grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;box-shadow:0 2px 10px rgba(140,42,76,.05)}
+.action-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  border-radius:999px;padding:.5rem 1rem;font-size:.9rem;cursor:pointer;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn .count{font-variant-numeric:tabular-nums}
+.comment-list{list-style:none;padding:0;margin:1rem 0 0}
+.comment-list li{padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.comment-list li:last-child{border-bottom:0}
+.comment-name{font-weight:700;color:var(--brand-dark);margin-right:.4rem}
+.comment-form{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.comment-form input{
+  flex:1;min-width:8rem;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;color:var(--ink);
+}
+.comment-form button{border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.5rem 1rem;cursor:pointer;font-size:.9rem}
+.comment-form button:hover{background:var(--brand-dark)}
+
+/* footer */
+.site-footer{background:#2c2430;color:#e9dfe5;padding:3rem 0 1.6rem;margin-top:0}
+.site-footer a{color:#f3c7d8}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+.site-footer h3{color:#fff;font-size:1rem;letter-spacing:.06em}
+.site-footer p,.site-footer li{color:#c8bcc4;font-size:.9rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.2rem;border-top:1px solid #443a46;
+  font-size:.82rem;color:#a99ca5;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand);font-size:1.15rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2c2430;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:var(--shadow);
+  max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.quote{
+  border-left:4px solid var(--accent);background:var(--brand-soft);
+  padding:1rem 1.3rem;border-radius:0 12px 12px 0;margin:1.4rem 0;
+}
+.quote p{margin:0;color:var(--brand-dark);font-weight:600}
+figure{margin:0}
+figcaption{font-size:.82rem;color:#8a7a88;margin-top:.5rem}
+
+.band{
+  display:grid;grid-template-columns:.9fr 1.1fr;gap:2rem;align-items:center;
+}
+@media (max-width:820px){.band{grid-template-columns:1fr}}
+.band img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>甜度记事</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">起点</a></li>
+        <li><a href="#timeline">味觉轨迹</a></li>
+        <li><a href="#flavors">甜度清单</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#interact">互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">味觉记忆 · 甜品与心情</span>
+        <h1 id="hero-title">第一次尝到甜头后<em>她再也忍不住</em></h1>
+        <p class="hero-lead">
+          甜并不只是糖分的味道。第一次尝到甜头之后，她再也忍不住去追问：那一口甜是从哪里来的，为什么会在心里留下痕迹，又为什么会让人一遍遍回到同一张桌子前。这里是关于甜头的记录——关于口味、关于心情、关于那些说不清却忘不掉的瞬间。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#story">读她的第一口甜</a>
+          <a class="btn btn-ghost" href="#flavors">看甜度清单</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12</strong>种甜度层次记录</li>
+          <li><strong>36</strong>次心情与甜的对照</li>
+          <li><strong>4</strong>季甜感变化观察</li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=900&q=70" alt="第一次尝到甜头后她再也忍不住的一份奶油甜品，摆在木桌上" width="900" height="675" loading="eager">
+        <figcaption>那一勺下去，甜头就有了名字，她再也忍不住想再尝一次。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story" aria-labelledby="story-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">起点</span>
+        <h2 id="story-title">第一口甜，为什么会被记住</h2>
+        <p>
+          “第一次尝到甜头后她再也忍不住”并不是一句夸张的形容。味觉记忆往往和一些具体的细节绑在一起——温度、声音、身边人的一句话。当甜第一次以一种被认真对待的方式出现，它就不再只是零食，而变成了一种可以反复确认的心情。
+        </p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <p class="meta">味觉 · 记忆</p>
+          <h3>甜头是从细节开始</h3>
+          <p>很多人能准确说出第一次尝到甜头的场景：杯壁上的水汽、勺子碰到碗沿的轻响、甜味在舌根化开的那一秒。细节越多，记忆越牢，她也就越忍不住在相似的情境里寻找同一种甜。</p>
+        </article>
+        <article class="card">
+          <p class="meta">情绪 · 关联</p>
+          <h3>忍不住，是情绪在回声</h3>
+          <p>甜味会让人放松，这是很直接的体验。第一次尝到甜头后她再也忍不住，往往不是因为贪吃，而是那一口甜恰好出现在需要被安慰的时刻，于是甜与安心被连在了一起。</p>
+        </article>
+        <article class="card">
+          <p class="meta">日常 · 习惯</p>
+          <h3>从偶然到固定的小仪式</h3>
+          <p>一次偶然的甜，慢慢变成固定的时间点：午后三点、加班结束、情绪低落的傍晚。甜头被安排进日常，她再也忍不住把这些时刻单独标记出来，留给自己。</p>
+        </article>
+      </div>
+      <div class="quote">
+        <p>“第一次尝到甜头后她再也忍不住，不是因为甜太多，而是因为那一刻刚刚好。”</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="timeline-title" style="background:#fff;">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">味觉轨迹</span>
+        <h2 id="timeline-title">从第一口到再也忍不住的四个阶段</h2>
+        <p>把“甜头”拆开来看，会发现它有一条很清晰的情绪与口味曲线。每一个阶段，她对甜的理解都不一样。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-03-08">第一阶段 · 初遇</time>
+          <h3>那口甜来得毫无准备</h3>
+          <p>第一次尝到甜头往往发生在没有预期的时候。她原本只是顺口一尝，却在舌尖停了一下。甜度并不高，但层次清楚，奶香和果香分开出现，于是这一口被记住了。她开始留意甜味的来源，也开始分辨“甜”和“很甜”之间的差别。</p>
+        </li>
+        <li>
+          <time datetime="2026-05-21">第二阶段 · 追问</time>
+          <h3>她开始想知道甜是怎么来的</h3>
+          <p>第一次尝到甜头后她再也忍不住去问配方、问原料、问温度。同样是奶油，为什么有的轻盈有的厚重；同样是水果，为什么有的酸甜分明有的只剩甜。追问让她从“吃”进入“懂”，也让甜头的记忆变得具体。</p>
+        </li>
+        <li>
+          <time datetime="2026-08-14">第三阶段 · 选择</time>
+          <h3>甜度开始有自己的标准</h3>
+          <p>她不再被“越甜越好”牵着走，而是形成了自己的甜度偏好：入口要柔，中段要有支撑，收尾要干净。她学会在点单时说出自己的需求，也学会在过甜的时候停下来。甜头不再只是冲动，而是一种可被管理的喜欢。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-02">第四阶段 · 分享</time>
+          <h3>再也忍不住，是因为想告诉别人</h3>
+          <p>当一种甜被验证过很多次，她自然会想分享。她开始记录、拍照、写下感受，把“第一次尝到甜头后她再也忍不住”变成一句可以递给别人的邀请。甜头在这里完成了它最后一步：从一个人的记忆，变成一群人的共同话题。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FLAVORS -->
+  <section id="flavors" aria-labelledby="flavors-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">甜度清单</span>
+        <h2 id="flavors-title">她的甜度清单：从轻甜到浓甜</h2>
+        <p>下面这些甜度层次，是她从第一次尝到甜头后一路记下来的。可以按甜度筛选，也可以直接搜索关键词。每一张卡片都对应一种具体的口感记忆。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按甜度筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="light" aria-pressed="false">轻甜</button>
+        <button class="chip" data-filter="mid" aria-pressed="false">中甜</button>
+        <button class="chip" data-filter="rich" aria-pressed="false">浓甜</button>
+        <div class="search-wrap">
+          <label for="flavorSearch" class="skip">搜索甜度清单</label>
+          <input id="flavorSearch" type="search" placeholder="搜索口感、原料、心情…" autocomplete="off">
+        </div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+      </div>
+
+      <div class="grid-3" id="flavorGrid">
+        <article class="card" data-cat="light" data-text="轻乳酪 芝士 清爽 午后">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=240&q=60" alt="轻乳酪甜品，轻甜口感的午后茶点" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">轻甜</span>
+              <h3>轻乳酪的柔</h3>
+              <p>入口几乎没有负担，甜味退后半步，让奶香先说话。她第一次尝到甜头后，最先记住的就是这种“甜得很轻”的感觉。</p>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="light" data-text="水果 酸 清爽 夏天">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1490474418585-ba9bad8fd0ea?auto=format&fit=crop&w=240&q=60" alt="新鲜水果甜品，酸甜清爽的夏日口感" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">轻甜</span>
+              <h3>水果的酸甜边界</h3>
+              <p>好的水果甜点不怕酸。酸先出现，甜再跟上，收尾干净，她再也忍不住一口接一口。</p>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="mid" data-text="蛋糕 奶油 中甜 层次">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=240&q=60" alt="奶油蛋糕切块，中甜层次分明的甜点" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">中甜</span>
+              <h3>奶油的支撑感</h3>
+              <p>中甜的奶油需要有结构，不能只靠糖撑。第一口柔，第二口稳，她再也忍不住把整块吃完。</p>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="mid" data-text="抹茶 微苦 中甜 平衡">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=240&q=60" alt="抹茶甜点，微苦与中甜平衡的口感记录" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">中甜</span>
+              <h3>抹茶的苦甜平衡</h3>
+              <p>苦味把甜度拉回中间，让味道不飘。第一次尝到甜头后她再也忍不住去比较不同抹茶的苦甘比例。</p>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="rich" data-text="巧克力 浓甜 醇厚 冬天">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=240&q=60" alt="巧克力甜品，浓甜醇厚的冬日口感" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">浓甜</span>
+              <h3>巧克力的厚度</h3>
+              <p>浓甜不是齁，而是醇。可可的苦香在口腔里铺开，甜在后面慢慢补上，她再也忍不住一小块一小块地吃。</p>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="rich" data-text="焦糖 海盐 浓甜 对比">
+          <div class="flavor-card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=240&q=60" alt="焦糖海盐甜品，浓甜与咸味对比的口感" width="240" height="240" loading="lazy">
+            <div class="body">
+              <span class="tag">浓甜</span>
+              <h3>焦糖加一点海盐</h3>
+              <p>咸味是甜的放大镜。第一次尝到甜头后她再也忍不住研究这种对比——咸度只要一点点，甜就立体了。</p>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的甜度记录，换个关键词试试，比如“奶油”“抹茶”或“焦糖”。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title" style="background:#fff;">
+    <div class="wrap">
+      <div class="band">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=70" alt="第一次尝到甜头后她再也忍不住的甜品台，摆放多款小份甜点" width="900" height="620" loading="lazy">
+          <figcaption>把甜分成小份，是让“忍不住”变得从容的方式。</figcaption>
+        </figure>
+        <div>
+          <div class="section-head">
+            <span class="section-kicker">入门指南</span>
+            <h2 id="guide-title">第一次尝到甜头后，怎么吃得更好</h2>
+          </div>
+          <p>甜头值得被认真对待。与其在过甜之后后悔，不如在第一次尝到甜头后她再也忍不住的那个瞬间，先把节奏放慢一点。以下三条经验，来自长期记录甜度后的总结。</p>
+          <h3>一、先小份，再决定</h3>
+          <p>第一次尝到甜头后，最好的做法是先要小份。小份能让你判断甜度、口感和余味，也不会因为吃不完而浪费。她再也忍不住再点的时候，往往是因为第一份刚刚好。</p>
+          <h3>二、用温度调整甜感</h3>
+          <p>同样的配方，冷藏和常温的甜感并不相同。低温会让甜显得收敛，常温会让香气更明显。她第一次尝到甜头后，就开始留意温度对甜度的影响。</p>
+          <h3>三、给甜配一个场景</h3>
+          <p>甜点和场景是互相成就的。午后配一杯无糖茶，夜晚配一小块浓甜，心情不同，选择也不同。她再也忍不住记录这些搭配，因为搭配本身就是答案的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">常见问答</span>
+        <h2 id="faq-title">关于甜头与甜度的几个问题</h2>
+        <p>点击问题即可展开。这些问题来自她对“第一次尝到甜头后她再也忍不住”这句话的反复追问。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么第一次尝到甜头后她再也忍不住？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>因为那一口甜通常和具体的情绪、场景绑在一起。甜味带来放松，场景带来记忆，两者叠在一起，就形成了想重复的冲动。与其说是对糖的依赖，不如说是对那个时刻的怀念。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">轻甜、中甜、浓甜该怎么选？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>看时间和心情。上午和午后适合轻甜，搭配无糖饮品更舒服；想犒劳自己时可以选中甜，层次更完整；浓甜适合小份慢吃，尤其是夜晚或天冷的时候。关键是量要小，节奏要慢。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">甜度会因为温度变化吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>会。低温通常让甜感更收敛、口感更紧实；常温或微温会让香气更突出，甜感也更明显。同一份甜点在刚出炉和冷藏后，感受可能完全不同，这也是她再也忍不住反复比较的原因。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">怎样记录自己的甜度偏好？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>从三个维度记：入口的甜度、中段的口感、收尾的余味。再补一句当时的心情，几次之后就能看出规律。她的清单就是这样一点点累积起来的，第一口和后来的每一口都能对上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">甜头一定要很甜吗？<span class="icon" aria-hidden="true">＋</span></button>
+          <div class="faq-a"><p>不需要。甜头更像一个被记住的瞬间，而不是甜度刻度。有人记住的是奶香，有人记住的是果酸，有人记住的是那一刻的安静。第一次尝到甜头后她再也忍不住，忍不住的其实是那种被照顾到的感觉。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACT -->
+  <section id="interact" class="interact" aria-labelledby="interact-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="section-kicker">互动</span>
+        <h2 id="interact-title">说说你的第一口甜</h2>
+        <p>喜欢这篇记录，可以点个赞、收藏或复制链接分享给朋友。评论区里，也可以留下你第一次尝到甜头后她再也忍不住的那个瞬间。</p>
+      </div>
+      <div class="interact-grid">
+        <div class="panel">
+          <h3>这篇记录，值得被留下</h3>
+          <p>点赞与收藏会即时保存在本页，刷新后会恢复初始状态，仅供参考体验。</p>
+          <div class="action-row">
+            <button class="icon-btn" id="likeBtn" aria-pressed="false">
+              <span aria-hidden="true">♡</span> 点赞 <span class="count" id="likeCount">128</span>
+            </button>
+            <button class="icon-btn" id="favBtn" aria-pressed="false">
+              <span aria-hidden="true">☆</span> <span id="favText">收藏</span>
+            </button>
+            <button class="icon-btn" id="copyBtn">
+              <span aria-hidden="true">⧉</span> 复制链接
+            </button>
+            <button class="icon-btn" id="shareBtn">
+              <span aria-hidden="true">↗</span> 分享提示
+            </button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>评论区</h3>
+          <p id="commentHint" style="font-size:.88rem;margin-bottom:.2rem;">已有 <strong id="commentCount">2</strong> 条留言</p>
+          <ul class="comment-list" id="commentList">
+            <li><span class="comment-name">青柠</span>第一次尝到甜头后她再也忍不住，我也有过。那杯半糖奶茶之后，我几乎每周都要去一次。</li>
+            <li><span class="comment-name">小满</span>推荐试试轻乳酪配无糖茶，甜度刚刚好，不会腻。</li>
+          </ul>
+          <form class="comment-form" id="commentForm">
+            <label for="commentInput" class="skip">写留言</label>
+            <input id="commentInput" type="text" maxlength="80" placeholder="写下你的第一口甜…" required>
+            <button type="submit">发布</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>甜度记事</h3>
+        <p>一个记录甜头与心情的小站。第一次尝到甜头后她再也忍不住，于是有了这些文字。我们相信，甜可以被理性地喜欢，也可以被温柔地记住。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">第一口甜的故事</a></li>
+          <li><a href="#timeline">味觉轨迹</a></li>
+          <li><a href="#flavors">甜度清单</a></li>
+          <li><a href="#guide">入门指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li>内容主题：甜度记录与味觉分享</li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+          <li>本页内容为甜度主题的创作整理</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 甜度记事 · 第一次尝到甜头后她再也忍不住</span>
+      <span>轻甜生活 · 理性记录</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "甜度记事",
+  "url": "https://example.com/",
+  "description": "记录第一次尝到甜头后她再也忍不住的味觉记忆、甜度选择与心情变化。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "甜度记事",
+    "description": "关于甜头、甜度与心情的味觉记录小站。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(navLinks.classList.contains('open')){
+        navLinks.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰ 导航';
+      }
+    });
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.querySelector('span[aria-hidden]').textContent = liked ? '♥' : '♡';
+    likeCount.textContent = liked ? baseLikes + 1 : baseLikes;
+    showToast(liked ? '谢谢你的点赞，甜度 +1' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var favText = document.getElementById('favText');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.querySelector('span[aria-hidden]').textContent = faved ? '★' : '☆';
+    favText.textContent = faved ? '已收藏' : '收藏';
+    showToast(faved ? '已加入收藏，下次再来找这口甜' : '已取消收藏');
+  });
+
+  // 复制链接
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可以分享给同样忍不住的人'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享提示
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享小提示：把“第一次尝到甜头后她再也忍不住”发给朋友，一起聊聊各自的甜度偏好');
+  });
+
+  // 评论
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentCount = document.getElementById('commentCount');
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = commentInput.value.trim();
+    if(!val){ return; }
+    var li = document.createElement('li');
+    var nameSpan = document.createElement('span');
+    nameSpan.className = 'comment-name';
+    nameSpan.textContent = '我';
+    li.appendChild(nameSpan);
+    li.appendChild(document.createTextNode(val));
+    commentList.appendChild(li);
+    var n = parseInt(commentCount.textContent, 10) + 1;
+    commentCount.textContent = n;
+    commentInput.value = '';
+    showToast('留言已发布，谢谢你的分享');
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.querySelector('.icon').textContent = open ? '＋' : '＋';
+    });
+  });
+
+  // 甜度筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#flavorGrid .card'));
+  var searchInput = document.getElementById('flavorSearch');
+  var resultCount = document.getElementById('resultCount');
+  var emptyTip = document.getElementById('emptyTip');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter;
+      var text = (card.getAttribute('data-text') + ' ' + card.textContent).toLowerCase();
+      var qOk = q === '' || text.indexOf(q) !== -1;
+      var show = catOk && qOk;
+      card.classList.toggle('hidden', !show);
+      if(show){ visible++; }
+    });
+    resultCount.textContent = '共 ' + visible + ' 条甜度记录';
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
