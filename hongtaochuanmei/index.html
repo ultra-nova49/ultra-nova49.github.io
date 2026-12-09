@@ -1,0 +1,845 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红桃传媒MV_红桃传媒MV作品库_红桃传媒MV幕后制作团队</title>
+<meta name="description" content="红桃传媒MV官方站点，汇集剧情向与视觉系MV作品库、幕后制作团队与拍摄手记，提供导演影像企划、艺人合作与创作投稿入口。">
+<meta name="keywords" content="红桃传媒MV,红桃传媒,剧情MV,影像企划,制作团队">
+<link rel="canonical" href="https://www.hongtaomedia.cn/">
+<meta property="og:title" content="红桃传媒MV_红桃传媒MV作品库_红桃传媒MV幕后制作团队">
+<meta property="og:description" content="红桃传媒MV官方站点，汇集剧情向与视觉系MV作品库与幕后制作团队。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "红桃传媒MV",
+      "description": "红桃传媒MV是以剧情叙事与影像美学为核心的MV内容品牌，涉足企划、拍摄、后期与发行全流程。",
+      "url": "https://www.hongtaomedia.cn/",
+      "logo": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=80",
+      "slogan": "把一首歌，拍成一部短电影"
+    },
+    {
+      "@type": "WebSite",
+      "name": "红桃传媒MV",
+      "url": "https://www.hongtaomedia.cn/",
+      "inLanguage": "zh-CN",
+      "publisher": {"@type": "Brand", "name": "红桃传媒MV"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question","name":"红桃传媒MV接受个人投稿吗？","acceptedAnswer":{"@type":"Answer","text":"接受。红桃传媒MV每季度开放一次创投通道，个人导演、摄影与编剧均可提交分镜提案。"}},
+        {"@type":"Question","name":"红桃传媒MV的拍摄周期一般多久？","acceptedAnswer":{"@type":"Answer","text":"单支剧情向MV从企划定稿到成片交付通常为四至六周，含前期勘景与后期调色混音。"}}
+      ]
+    }
+  ]
+}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --red:#c0263f;
+  --red-deep:#8f1730;
+  --ink:#1d2230;
+  --ink-soft:#454b5c;
+  --mist:#f4f2f5;
+  --line:#e2dce4;
+  --gold:#c9a04a;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(29,34,48,.09);
+}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:linear-gradient(180deg,#faf9fb 0%,#f4f2f5 100%);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+section{padding:clamp(48px,7vw,86px) 0;}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);}
+
+/* ---------- 顶部导航 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(250,249,251,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px;}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;letter-spacing:.5px;}
+.logo .mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--red),var(--red-deep));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:900;
+  box-shadow:0 6px 14px rgba(192,38,63,.28);
+}
+.logo span em{color:var(--red);font-style:normal;}
+.nav-links{display:flex;align-items:center;gap:clamp(10px,1.6vw,26px);font-size:.94rem;color:var(--ink-soft);}
+.nav-links a{padding:6px 2px;border-bottom:2px solid transparent;transition:.25s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--red);border-bottom-color:var(--red);outline:none;}
+.burger{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:10px;
+  background:var(--white);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+}
+.burger span{width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.28s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -8%,rgba(192,38,63,.20),transparent 62%),
+    radial-gradient(700px 380px at 6% 104%,rgba(201,160,74,.18),transparent 60%),
+    linear-gradient(160deg,#1d2230 0%,#2a2136 55%,#3a2130 100%);
+  color:#f6f3f6;
+  padding:clamp(56px,8vw,104px) 0 clamp(52px,7vw,92px);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+  background:radial-gradient(closest-side,rgba(255,255,255,.07),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:2;}
+.tagline{
+  display:inline-flex;align-items:center;gap:8px;font-size:.8rem;letter-spacing:2px;
+  color:#f3c8d2;border:1px solid rgba(243,200,210,.35);padding:5px 14px;border-radius:999px;margin-bottom:20px;
+}
+.tagline i{width:6px;height:6px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px rgba(192,38,63,.25);}
+.hero h1{
+  font-size:clamp(1.85rem,4.4vw,3.15rem);line-height:1.28;font-weight:800;letter-spacing:.5px;margin-bottom:18px;
+}
+.hero h1 em{font-style:normal;color:#ff9fb2;}
+.hero p{color:#cfc7d2;max-width:36em;margin-bottom:28px;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:34px;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 26px;border-radius:999px;font-weight:600;font-size:.94rem;
+  border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;box-shadow:0 10px 24px rgba(192,38,63,.35);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(192,38,63,.44);}
+.btn-ghost{background:rgba(255,255,255,.07);color:#f6f3f6;border-color:rgba(246,243,246,.28);}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,44px);}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;letter-spacing:.5px;}
+.hero-stats small{color:#b4a9ba;font-size:.8rem;letter-spacing:1px;}
+.hero-visual{position:relative;}
+.hero-visual img{
+  border-radius:20px;box-shadow:0 26px 60px rgba(0,0,0,.45);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+  border:1px solid rgba(255,255,255,.14);
+}
+.hero-badge{
+  position:absolute;left:-14px;bottom:22px;background:rgba(29,34,48,.82);
+  border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(8px);
+  padding:12px 16px;border-radius:12px;font-size:.8rem;line-height:1.55;color:#e7dfe9;
+  box-shadow:var(--shadow);
+}
+.hero-badge b{color:#ff9fb2;display:block;font-size:.92rem;}
+
+/* ---------- 通用标题 ---------- */
+.sec-head{max-width:760px;margin-bottom:clamp(26px,4vw,44px);}
+.sec-kicker{font-size:.78rem;letter-spacing:3px;color:var(--red);font-weight:700;margin-bottom:10px;text-transform:uppercase;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,2.05rem);line-height:1.4;font-weight:800;margin-bottom:12px;}
+.sec-head p{color:var(--ink-soft);font-size:.96rem;}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center;}
+
+/* ---------- 作品筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:7px 18px;border-radius:999px;font-size:.86rem;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--red);color:var(--red);}
+.chip.active{background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;border-color:transparent;box-shadow:0 6px 16px rgba(192,38,63,.25);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(258px,1fr));gap:clamp(16px,2.2vw,26px);}
+.card{
+  background:var(--white);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:0 4px 14px rgba(29,34,48,.05);transition:.3s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#f0d3da;}
+.card-media{position:relative;overflow:hidden;aspect-ratio:16/10;background:#ddd;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease;}
+.card:hover .card-media img{transform:scale(1.06);}
+.card-tag{
+  position:absolute;left:10px;top:10px;background:rgba(29,34,48,.78);color:#fff;
+  font-size:.72rem;padding:3px 10px;border-radius:999px;backdrop-filter:blur(4px);letter-spacing:.5px;
+}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1;}
+.card-body h3{font-size:1.02rem;font-weight:700;line-height:1.5;}
+.card-body p{font-size:.86rem;color:var(--ink-soft);flex:1;}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:#8a8996;padding-top:8px;border-top:1px dashed var(--line);}
+.like-btn{
+  border:1px solid var(--line);background:var(--mist);border-radius:999px;
+  padding:4px 12px;font-size:.78rem;cursor:pointer;color:var(--ink-soft);
+  display:inline-flex;align-items:center;gap:5px;transition:.22s;font-family:inherit;
+}
+.like-btn:hover{border-color:var(--red);color:var(--red);}
+.like-btn.liked{background:rgba(192,38,63,.1);border-color:rgba(192,38,63,.4);color:var(--red);font-weight:700;}
+.like-btn.liked .heart{animation:pop .35s ease;}
+@keyframes pop{0%{transform:scale(1)}40%{transform:scale(1.45)}100%{transform:scale(1)}}
+.empty-tip{text-align:center;padding:40px 0;color:var(--ink-soft);display:none;}
+
+/* ---------- 关于 / 团队 ---------- */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,58px);align-items:center;}
+.about-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);position:relative;}
+.about-media img{aspect-ratio:5/4;object-fit:cover;width:100%;}
+.about-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:30px 20px 16px;
+  background:linear-gradient(transparent,rgba(29,34,48,.82));color:#f0e9f1;font-size:.82rem;
+}
+.about-list{display:grid;gap:14px;margin-top:22px;}
+.about-list li{display:flex;gap:14px;align-items:flex-start;background:var(--white);border:1px solid var(--line);border-radius:12px;padding:14px 16px;}
+.about-list .dot{
+  width:36px;height:36px;flex:0 0 36px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#fbe8ec,#f6d3db);color:var(--red);font-weight:800;font-size:.86rem;
+}
+.about-list b{display:block;font-size:.96rem;margin-bottom:2px;}
+.about-list span{font-size:.85rem;color:var(--ink-soft);}
+
+/* ---------- 制作流程 ---------- */
+.flow{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.flow-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(214px,1fr));gap:18px;}
+.flow-item{
+  background:linear-gradient(180deg,#fbf9fb,#f6f3f7);border:1px solid var(--line);
+  border-radius:var(--radius);padding:24px 20px;position:relative;transition:.3s;
+}
+.flow-item:hover{transform:translateY(-5px);border-color:#ecc6d0;box-shadow:var(--shadow);}
+.flow-item .num{font-size:2rem;font-weight:900;color:#e3d6dc;line-height:1;margin-bottom:10px;letter-spacing:-1px;}
+.flow-item h3{font-size:1rem;margin-bottom:8px;}
+.flow-item p{font-size:.85rem;color:var(--ink-soft);}
+
+/* ---------- 观点 / 文章 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;}
+.news{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:22px;transition:.3s;}
+.news:hover{box-shadow:var(--shadow);border-color:#ecc6d0;}
+.news .date{font-size:.76rem;color:var(--red);letter-spacing:1px;font-weight:700;}
+.news h3{font-size:1.05rem;margin:8px 0 10px;line-height:1.55;}
+.news p{font-size:.87rem;color:var(--ink-soft);}
+.news .more{display:inline-block;margin-top:14px;font-size:.83rem;font-weight:600;color:var(--red);}
+.news .more:hover{text-decoration:underline;}
+.copy-row{display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;}
+.mini-btn{
+  border:1px solid var(--line);background:var(--mist);border-radius:999px;padding:5px 13px;
+  font-size:.76rem;color:var(--ink-soft);cursor:pointer;transition:.22s;font-family:inherit;
+}
+.mini-btn:hover{border-color:var(--red);color:var(--red);}
+.mini-btn.saved{background:rgba(201,160,74,.16);border-color:rgba(201,160,74,.5);color:#8a6a24;font-weight:700;}
+
+/* ---------- 数据 ---------- */
+.metrics{background:linear-gradient(150deg,#221e2c,#3a2231 78%);color:#f3edf4;border-radius:22px;padding:clamp(30px,5vw,58px);}
+.metrics-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:26px;text-align:center;}
+.metrics-grid b{display:block;font-size:clamp(1.7rem,3.4vw,2.6rem);color:#ff9fb2;letter-spacing:.5px;}
+.metrics-grid span{font-size:.85rem;color:#c9bfd0;letter-spacing:1px;}
+
+/* ---------- 合作 / 投稿 ---------- */
+.cta-box{
+  background:linear-gradient(135deg,#fbeef1,#f5eef8);border:1px solid #eed9e0;border-radius:22px;
+  padding:clamp(28px,5vw,54px);display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+}
+.cta-box h2{font-size:clamp(1.3rem,2.6vw,1.9rem);line-height:1.45;margin-bottom:12px;}
+.cta-box p{color:var(--ink-soft);font-size:.93rem;margin-bottom:22px;}
+.cta-form{display:flex;flex-direction:column;gap:12px;}
+.cta-form input,.cta-form select{
+  width:100%;padding:12px 16px;border-radius:10px;border:1px solid #ddccd5;background:#fff;
+  font-family:inherit;font-size:.9rem;color:var(--ink);transition:.22s;
+}
+.cta-form input:focus,.cta-form select:focus{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(192,38,63,.14);}
+.form-note{font-size:.78rem;color:#8a8996;}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:840px;margin:0 auto;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden;transition:.25s;}
+.faq-item.open{border-color:#ecc6d0;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;padding:17px 20px;background:none;border:none;cursor:pointer;
+  font-family:inherit;font-size:.97rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--red);font-weight:400;transition:.28s;flex:0 0 auto;}
+.faq-item.open .faq-q::after{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 20px 18px;font-size:.88rem;color:var(--ink-soft);}
+
+/* ---------- 页脚 ---------- */
+footer{background:#1b1f2b;color:#b8b2c0;padding:clamp(40px,6vw,68px) 0 26px;margin-top:16px;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px;}
+footer h4{color:#f2edf3;font-size:.94rem;margin-bottom:14px;letter-spacing:.6px;}
+footer p,footer li{font-size:.84rem;line-height:2;}
+footer a:hover{color:#ff9fb2;}
+.foot-bottom{border-top:1px solid #2c3140;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:.78rem;color:#7f7a8b;}
+.foot-brand{display:flex;align-items:center;gap:10px;color:#f2edf3;font-weight:800;font-size:1.05rem;margin-bottom:12px;}
+.foot-brand .mark{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--red),var(--red-deep));display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:900;}
+
+/* ---------- 回到顶部 / Toast ---------- */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;cursor:pointer;background:linear-gradient(135deg,var(--red),var(--red-deep));color:#fff;
+  font-size:1.05rem;box-shadow:0 10px 24px rgba(192,38,63,.38);
+  opacity:0;visibility:hidden;transform:translateY(14px);transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{transform:translateY(-3px);}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);
+  background:#241f2b;color:#f5f0f6;padding:11px 22px;border-radius:999px;font-size:.85rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.3);opacity:0;visibility:hidden;transition:.3s;z-index:90;
+  border:1px solid rgba(255,255,255,.12);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{max-width:440px;margin:0 auto;}
+  .hero-badge{left:0;}
+  .about-grid{grid-template-columns:1fr;}
+  .cta-box{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav{height:62px;}
+  .burger{display:flex;}
+  .nav-links{
+    position:absolute;top:62px;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fbf9fb;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;box-shadow:0 16px 26px rgba(29,34,48,.09);
+  }
+  .nav-links.open{max-height:340px;}
+  .nav-links a{padding:14px 22px;border-bottom:1px solid var(--line);}
+  .nav-links a:hover{border-bottom-color:var(--line);background:#f3eef4;}
+  .hero{padding-top:44px;}
+  .hero-stats{gap:20px;}
+  .metrics{border-radius:16px;}
+  .foot-grid{grid-template-columns:1fr;}
+  .foot-bottom{justify-content:center;text-align:center;}
+  .to-top{right:14px;bottom:18px;width:42px;height:42px;}
+  section{padding:42px 0;}
+}
+@media (max-width:420px){
+  .hero-actions .btn{width:100%;}
+  .card-meta{flex-direction:column;align-items:flex-start;gap:8px;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+:focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <nav class="wrap nav" aria-label="主导航">
+    <a class="logo" href="#top" aria-label="红桃传媒MV首页">
+      <span class="mark" aria-hidden="true">♥</span>
+      <span>红桃传媒<em>MV</em></span>
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="#works">作品库</a>
+      <a href="#about">品牌理念</a>
+      <a href="#flow">制作流程</a>
+      <a href="#insight">影像观点</a>
+      <a href="#join">合作投稿</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tagline"><i aria-hidden="true"></i>剧情向影像 · 视觉系叙事</span>
+        <h1>红桃传媒MV：把一首歌，拍成一部<em>短电影</em></h1>
+        <p>红桃传媒MV以剧情叙事与影像美学为核心，从企划、分镜、拍摄到调色混音全流程自建团队。我们相信每一支MV都不只是三分钟的伴奏画面，而是可以反复观看、能被记住的微型电影。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览红桃传媒MV作品库</a>
+          <a class="btn btn-ghost" href="#join">提交拍摄提案</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>180+</b><small>已交付MV作品</small></div>
+          <div><b>46</b><small>合作音乐人</small></div>
+          <div><b>9</b><small>影像类奖项提名</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=900&q=80" alt="红桃传媒MV拍摄现场的电影感灯光与摄影机位" width="900" height="1125" fetchpriority="high">
+        <div class="hero-badge">
+          <b>红桃传媒MV · 年度企划</b>
+          《回声十二条街》剧情单元已上线
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 作品库 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Selected Works</div>
+        <h2>红桃传媒MV作品库：按影像风格检索</h2>
+        <p>红桃传媒MV的作品按叙事结构分为剧情向、视觉系、纪实感与实验影像四类。每支作品都由独立的分镜剧本出发，配合定制化的美术与色彩方案完成。点击下方标签即可筛选，喜欢某个作品可以点个赞。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品风格筛选">
+        <button class="chip active" data-filter="all">全部作品</button>
+        <button class="chip" data-filter="story">剧情向</button>
+        <button class="chip" data-filter="visual">视觉系</button>
+        <button class="chip" data-filter="doc">纪实感</button>
+        <button class="chip" data-filter="exp">实验影像</button>
+      </div>
+
+      <div class="card-grid" id="workGrid">
+        <article class="card" data-cat="story">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=700&q=80" alt="红桃传媒MV《回声十二条街》雨夜街头的剧情片段" loading="lazy" width="700" height="438">
+            <span class="card-tag">剧情向</span>
+          </div>
+          <div class="card-body">
+            <h3>《回声十二条街》</h3>
+            <p>以十二个街区为时间刻度，讲述一次未说出口的告别。红桃传媒MV在这支作品里采用单镜头长调度，让城市本身成为叙事者。</p>
+            <div class="card-meta">
+              <span>2026 · 剧情单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">328</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="visual">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=700&q=80" alt="红桃传媒MV视觉系作品中的舞台光柱与剪影画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">视觉系</span>
+          </div>
+          <div class="card-body">
+            <h3>《赤色棱镜》</h3>
+            <p>高饱和色块与几何切割的组合实验。红桃传媒MV团队用实景搭景代替绿幕，让每一帧都保留真实光线的呼吸感。</p>
+            <div class="card-meta">
+              <span>2026 · 视觉单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">512</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="doc">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=700&q=80" alt="红桃传媒MV纪实感作品记录的live现场人群" loading="lazy" width="700" height="438">
+            <span class="card-tag">纪实感</span>
+          </div>
+          <div class="card-body">
+            <h3>《一百公里的回声》</h3>
+            <p>跟随巡演车队拍摄的纪实影像。红桃传媒MV的摄影组只用自然光与手持镜头，记录音乐人真实的工作状态。</p>
+            <div class="card-meta">
+              <span>2025 · 纪实单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">247</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="exp">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=700&q=80" alt="红桃传媒MV实验影像中的抽象光影叠加画面" loading="lazy" width="700" height="438">
+            <span class="card-tag">实验影像</span>
+          </div>
+          <div class="card-body">
+            <h3>《无声章节》</h3>
+            <p>全片不使用对白，以环境音与画面节奏推进情绪。红桃传媒MV尝试把声音设计前置到企划阶段，形成影像与音轨的双向叙事。</p>
+            <div class="card-meta">
+              <span>2025 · 实验单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">189</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="story">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=700&q=80" alt="红桃传媒MV剧情向作品里的演唱会段落场景" loading="lazy" width="700" height="438">
+            <span class="card-tag">剧情向</span>
+          </div>
+          <div class="card-body">
+            <h3>《第二场雪》</h3>
+            <p>双线叙事交错，讲述两段相隔十年的相遇。红桃传媒MV在剪辑上采用同调性镜头匹配，让时间切换自然发生。</p>
+            <div class="card-meta">
+              <span>2026 · 剧情单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">436</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="visual">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=700&q=80" alt="红桃传媒MV视觉系作品里的镜面反射与暖色调灯光" loading="lazy" width="700" height="438">
+            <span class="card-tag">视觉系</span>
+          </div>
+          <div class="card-body">
+            <h3>《镜中人》</h3>
+            <p>以镜像与投影构成对称画面。红桃传媒MV的美术团队手工制作了十二面异形镜，让反射本身成为叙事线索。</p>
+            <div class="card-meta">
+              <span>2025 · 视觉单元</span>
+              <button class="like-btn" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="like-num">302</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无作品，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 品牌理念 -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <figure class="about-media">
+        <img src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=900&q=80" alt="红桃传媒MV团队在片场讨论分镜与构图" loading="lazy" width="900" height="720">
+        <figcaption>红桃传媒MV 制作现场 · 分镜讨论会</figcaption>
+      </figure>
+      <div>
+        <div class="sec-kicker">Our Approach</div>
+        <h2>红桃传媒MV为什么坚持"先有剧本，再开机"</h2>
+        <p>红桃传媒MV从成立之初就确定了工作顺序：先写文学脚本，再做视听设计，最后才进入拍摄。一支MV如果只有好看的画面而没有内在叙事，很难在观众心里停留超过一次播放。我们宁愿多花两周打磨分镜，也不愿在现场临时拼凑。</p>
+        <ul class="about-list">
+          <li>
+            <span class="dot" aria-hidden="true">01</span>
+            <div><b>叙事优先</b><span>每支红桃传媒MV作品都有完整的文学脚本，明确人物动机与情绪弧线。</span></div>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">02</span>
+            <div><b>实景实拍</b><span>尽可能以真实场景与自然光完成拍摄，保留画面的颗粒与温度。</span></div>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">03</span>
+            <div><b>声音前置</b><span>混音与声音设计在企划阶段就参与讨论，避免后期补救。</span></div>
+          </li>
+          <li>
+            <span class="dot" aria-hidden="true">04</span>
+            <div><b>统一色彩</b><span>红桃传媒MV为每个作品单元定制专属色板，形成可辨识的视觉语言。</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 制作流程 -->
+  <section id="flow" class="flow">
+    <div class="wrap">
+      <div class="sec-head center">
+        <div class="sec-kicker">Process</div>
+        <h2>红桃传媒MV的一支作品如何诞生</h2>
+        <p>从一句旋律到成片交付，红桃传媒MV把制作拆成六个可控节点，每一步都有明确的交付物与审片机制，让创作与效率保持平衡。</p>
+      </div>
+      <div class="flow-grid">
+        <div class="flow-item"><div class="num">01</div><h3>听见故事</h3><p>与音乐人完成深度访谈，提取歌曲背后的真实情绪与记忆，形成一万字以内的创作纪要。</p></div>
+        <div class="flow-item"><div class="num">02</div><h3>文学脚本</h3><p>由编剧完成叙事结构设计，明确人物关系、时间线与情绪推进节点。</p></div>
+        <div class="flow-item"><div class="num">03</div><h3>分镜与美术</h3><p>红桃传媒MV的分镜组产出逐镜画面，美术组同步给出场景、道具与色板方案。</p></div>
+        <div class="flow-item"><div class="num">04</div><h3>勘景与筹备</h3><p>完成实景勘测、光位设计与拍摄排期，确保单日拍摄效率与安全边界。</p></div>
+        <div class="flow-item"><div class="num">05</div><h3>拍摄执行</h3><p>现场按分镜推进，同时保留即兴空间，让演员的真实反应进入镜头。</p></div>
+        <div class="flow-item"><div class="num">06</div><h3>后期与交付</h3><p>剪辑、调色、声音设计三线并行，最终输出适配多平台的版本文件。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像观点 -->
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Insights</div>
+        <h2>红桃传媒MV的影像观点与制作手记</h2>
+        <p>我们把每次拍摄中遇到的问题、想到的方法整理成公开笔记，既是对自己的复盘，也希望能给同样在做影像的人一点参考。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <div class="date">2026.11.18 · 制作手记</div>
+          <h3>为什么红桃传媒MV的夜景常用暖光</h3>
+          <p>在《回声十二条街》里，我们刻意避开了冷蓝色夜景的惯例。暖光让城市显得有人生活过，也让告别这件事不至于过于冰冷。光色不只是审美选择，它决定了观众愿不愿意代入角色的情绪。</p>
+          <div class="copy-row">
+            <button class="mini-btn save-btn" data-label="收藏文章">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.hongtaomedia.cn/insight/night-light">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news">
+          <div class="date">2026.10.06 · 观点</div>
+          <h3>三分钟里，能装下多少人的人生</h3>
+          <p>MV的时长限制不是束缚，而是筛选器。红桃传媒MV认为，好的短篇影像只需要一个清晰的转折和一个能被记住的细节，其余都可以交给观众补全。克制本身就是一种表达。</p>
+          <div class="copy-row">
+            <button class="mini-btn save-btn" data-label="收藏文章">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.hongtaomedia.cn/insight/three-minutes">复制链接</button>
+          </div>
+        </article>
+
+        <article class="news">
+          <div class="date">2026.08.22 · 幕后</div>
+          <h3>一场十二小时拍摄的现场记录</h3>
+          <p>《第二场雪》的拍摄只有一天窗口期。红桃传媒MV的摄影与灯光组提前做了三套预案，最终按分钟推进完成全部镜头。这份记录里包含现场调度表与两支备用镜头的取舍原因。</p>
+          <div class="copy-row">
+            <button class="mini-btn save-btn" data-label="收藏文章">收藏</button>
+            <button class="mini-btn copy-btn" data-link="https://www.hongtaomedia.cn/insight/twelve-hours">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="metrics" style="margin-top:clamp(28px,4vw,48px)">
+        <div class="metrics-grid">
+          <div><b>180+</b><span>MV 成片交付</span></div>
+          <div><b>12</b><span>长期合作导演</span></div>
+          <div><b>46</b><span>合作音乐人</span></div>
+          <div><b>9</b><span>影像奖项提名</span></div>
+          <div><b>3.2亿</b><span>作品累计播放</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 合作投稿 -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <div class="sec-kicker">Cooperation</div>
+          <h2>有想拍成影像的歌，欢迎交给红桃传媒MV</h2>
+          <p>红桃传媒MV每季度开放一批创投名额，面向独立音乐人、导演与编剧。你只需要提供歌曲与一个想讲的故事，剩下的分镜、拍摄与后期由我们共同完成。提交后三个工作日内会收到反馈邮件。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label class="sr" for="name">称呼</label>
+          <input id="name" name="name" type="text" placeholder="你的称呼 / 乐队名" required>
+          <label class="sr" for="style">提案类型</label>
+          <select id="style" name="style">
+            <option value="剧情向MV提案">剧情向MV提案</option>
+            <option value="视觉系MV提案">视觉系MV提案</option>
+            <option value="纪实影像合作">纪实影像合作</option>
+            <option value="幕后纪录短片">幕后纪录短片</option>
+          </select>
+          <button class="btn btn-primary" type="submit">提交提案</button>
+          <p class="form-note">提交后仅为意向登记，红桃传媒MV不会公开你的联系方式。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head center">
+        <div class="sec-kicker">FAQ</div>
+        <h2>关于红桃传媒MV的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红桃传媒MV接受个人投稿吗？</button>
+          <div class="faq-a"><p>接受。红桃传媒MV每季度开放一次创投通道，个人导演、摄影与编剧均可提交分镜提案。我们更看重故事是否完整，而不是设备清单有多长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">红桃传媒MV的拍摄周期一般多久？</button>
+          <div class="faq-a"><p>单支剧情向MV从企划定稿到成片交付通常为四至六周，含前期勘景与后期调色混音。若涉及跨城实景或多组演员调度，周期会相应延长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以指定红桃传媒MV的导演吗？</button>
+          <div class="faq-a"><p>可以提出风格偏好。红桃传媒MV会根据歌曲调性与叙事方向推荐合适的导演与摄影组合，并在企划会上说明各自的代表作与工作方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品版权如何归属？</button>
+          <div class="faq-a"><p>成片的发行与商业使用权按合同约定归属委托方，红桃传媒MV保留在作品库与创作档案中非商业展示的权利，具体条款在企划阶段即明确写入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预算有限还能合作吗？</button>
+          <div class="faq-a"><p>红桃传媒MV设有轻量制作线，以单场景、双机位的方式控制成本，把资源集中在叙事与表演上。适合第一次拍摄影像作品的独立音乐人。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand"><span class="mark" aria-hidden="true">♥</span>红桃传媒MV</div>
+        <p>以剧情叙事与影像美学为核心的MV内容品牌。红桃传媒MV专注把歌曲转化为可被反复观看的短篇影像，服务音乐人与影像创作者。</p>
+      </div>
+      <div>
+        <h4>作品与内容</h4>
+        <ul>
+          <li><a href="#works">红桃传媒MV作品库</a></li>
+          <li><a href="#insight">影像观点与手记</a></li>
+          <li><a href="#flow">制作流程说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作</h4>
+        <ul>
+          <li><a href="#join">MV企划合作</a></li>
+          <li><a href="#join">导演与编剧投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>合作邮箱：hello@hongtaomedia.cn</li>
+          <li>制作基地：城市影像工坊 B 座</li>
+          <li>工作时间：周一至周五 10:00–19:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 红桃传媒MV · 保留所有权利</span>
+      <span>红桃传媒MV · 剧情向影像与视觉系叙事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 2. 作品标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#workGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.dataset.filter;
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 3. 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? (n + 1) : (n - 1);
+    });
+  });
+
+  /* 4. 收藏状态切换 + 复制链接 Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.dataset.link || location.href;
+      function done(){
+        btn.textContent = '链接已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动选择链接'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try{ document.execCommand('copy'); done(); }
+        catch(err){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 5. FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var ans = item.querySelector('.faq-a');
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(it){
+        it.classList.remove('open');
+        it.querySelector('.faq-a').style.maxHeight = null;
+        it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 6. 投稿表单前端反馈 */
+  var form = document.getElementById('joinForm');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('name').value.trim();
+    if(!name){
+      showToast('请先填写称呼或乐队名');
+      document.getElementById('name').focus();
+      return;
+    }
+    showToast('提案已提交，红桃传媒MV将在三个工作日内回复');
+    form.reset();
+  });
+
+  /* 7. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
